@@ -3,6 +3,16 @@
 Automated OSINT and threat intelligence gathering for IPs and domains.
 Includes a Streamlit dashboard and CLI tools.
 
+## Portfolio Status
+
+**✅ Built** — this repository is the working implementation for the
+[ThreatConnect AI](https://github.com/malikatemz/reimagined-octo-eureka/blob/main/ideas/it-security/threatconnect-ai.md)
+opportunity in the [AI SaaS Portfolio](https://github.com/malikatemz/reimagined-octo-eureka).
+
+**Verification (23 Nov 2026):** OSINT collectors, Streamlit dashboard, and CLI tools for IP, domain, DNS, and certificate intelligence; verified in the portfolio audit.
+
+---
+
 ## Features
 - **IP Intelligence:** Shodan (free), AbuseIPDB, VirusTotal
 - **Domain Intelligence:** DNS records, certificate history (crt.sh)
